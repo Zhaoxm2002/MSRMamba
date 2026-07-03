@@ -1,0 +1,19 @@
+model:
+  in_channels: 3
+  in_samples: 3001
+  d_model: 32
+  num_layers: 3
+  patch_sizes: [6, 12, 24, 48]
+  d_state: 16
+  d_conv: 4
+  expand: 2
+  dropout: 0.1
+  top_k: 2
+  num_freq: 8
+  lr: 0.001
+
+training:
+  batch_size: 1024
+  max_epochs: 100
+  accelerator: auto
+  devices: auto
