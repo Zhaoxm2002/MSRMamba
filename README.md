@@ -5,7 +5,7 @@ Mamba Network for Seismic Phase Picking**.
 
 MSRMamba is designed for automated P- and S-wave arrival picking. The model
 combines an FFT-based joint time-frequency multi-scale router with adaptive
-PatchMamba paths, allowing each waveform sample to select discriminative
+Mamba paths, allowing each waveform sample to select discriminative
 temporal-scale modelling paths.
 
 ## Installation
